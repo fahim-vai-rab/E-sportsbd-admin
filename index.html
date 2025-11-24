@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+<!-- Login Card -->
+<div id="loginCard" class="card login-card">
+  <h2>Admin Login</h2>
+  <input type="password" id="adminPwdInput" placeholder="Enter password">
+  <button id="btnLogin" class="btn">Login</button>
+  <button id="btnResetDefault" class="btn ghost">Reset Default Password</button>
+  <p id="loginMsg" class="small red"></p>
+</div>
+
+<!-- Main App -->
+<div id="app" style="display:none;">
+  <header>
+    <div>Admin Panel — <span id="loggedAs"></span></div>
+    <button id="logoutBtn" class="btn ghost">Logout</button>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <button id="nav-dashboard" class="active">Dashboard</button>
+    <button id="nav-registrations">Registrations</button>
+    <button id="nav-settings">Settings</button>
+  </nav>
+
+  <!-- Views -->
+  <div id="view-dashboard">
+    <h2>Dashboard Summary</h2>
+    <div id="summary" class="summary-pills"></div>
+    <h3>Recent Registrations</h3>
+    <input type="text" id="search" placeholder="Search...">
+    <select id="filterStatus">
+      <option value="all">All Status</option>
+      <option value="pending">Pending</option>
+      <option value="approved">Approved</option>
+      <option value="rejected">Rejected</option>
+    </select>
+    <button id="btnExport" class="btn">Export CSV</button>
+    <div id="tableWrap"></div>
+  </div>
+
+  <div id="view-registrations" style="display:none;">
+    <h2>Pending</h2>
+    <div id="regPending"></div>
+    <h2>Approved</h2>
+    <div id="regApproved"></div>
+    <h2>Rejected</h2>
+    <div id="regRejected"></div>
+  </div>
+
+  <div id="view-settings" style="display:none;">
+    <h2>Change Password</h2>
+    <input type="password" id="curPwd" placeholder="Current password">
+    <input type="password" id="newPwd" placeholder="New password">
+    <button id="btnChangePwd" class="btn">Change</button>
+    <p id="pwdMsg" class="small"></p>
+  </div>
+</div>
+
+<!-- Modal Container -->
+<div id="modalRoot" style="display:none;"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

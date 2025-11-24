@@ -1,0 +1,39 @@
+/* General */
+body { font-family: Arial,sans-serif; margin:0; padding:20px; background:#111; color:#fff; }
+h2,h3 { color:#ff4500; margin:10px 0; }
+input, select { padding:6px; margin:4px 0; border-radius:6px; border:none; width:200px; }
+input:focus, select:focus { outline:none; }
+button.btn { padding:6px 12px; border:none; border-radius:6px; cursor:pointer; background:#ff4500; color:#fff; }
+button.btn.ghost { background:#222; color:#ff4500; border:1px solid #ff4500; }
+button.btn.red { background:#d00; }
+button.btn:hover { opacity:0.9; }
+
+/* Login */
+.login-card { max-width:300px; margin:50px auto; padding:20px; background:#222; border-radius:12px; text-align:center; }
+
+/* Header & Nav */
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.nav { display:flex; gap:8px; margin-bottom:12px; }
+.nav button { padding:6px 12px; background:#222; color:#ff4500; border:none; border-radius:6px; cursor:pointer; }
+.nav button.active { background:#ff4500; color:#111; }
+
+/* Summary Pills */
+.pill { display:inline-block; background:#222; padding:6px 12px; margin:4px; border-radius:12px; }
+
+/* Table */
+.list-table { width:100%; border-collapse:collapse; margin-top:12px; }
+.list-table th, .list-table td { border:1px solid #222; padding:6px; text-align:center; }
+.img-thumb-small { width:50px; height:50px; object-fit:cover; border-radius:4px; }
+.pill.pending { background:orange; color:#111; padding:2px 6px; border-radius:8px; }
+.pill.approved { background:green; color:#fff; padding:2px 6px; border-radius:8px; }
+.pill.rejected { background:red; color:#fff; padding:2px 6px; border-radius:8px; }
+
+/* Modal */
+.modal-back { position:fixed; inset:0; background:rgba(0,0,0,0.7); display:flex; align-items:center; justify-content:center; z-index:999; }
+.modal { background:#222; color:#fff; padding:20px; border-radius:12px; max-width:600px; width:90%; }
+.modal-img-large { width:250px; height:auto; object-fit:contain; border-radius:8px; margin-bottom:12px; }
+.modal-img { width:180px; height:110px; object-fit:cover; border-radius:6px; }
+
+/* Small text */
+.small { font-size:12px; color:#aaa; }
+.red { color:#f55; }
